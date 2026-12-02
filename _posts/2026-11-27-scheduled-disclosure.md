@@ -1,6 +1,6 @@
 ---
 title: scheduled-discloure 논문 분석
-date: 2026-11-21
+date: 2026-11-27
 categories: [논문/컨퍼런스]
 tags: [논문, 부채널]
 ---
