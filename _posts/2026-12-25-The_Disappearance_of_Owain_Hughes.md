@@ -5,9 +5,9 @@ categories: [CTF/Wargame]
 tags: [OSINT, OSINT.UK, Wargame]
 ---
 
-# **The First Lead**
+## The First Lead
 
-## 문제 설명
+### 문제 설명
 
 ```
 The Hughes family is deeply concerned. Their 19-year-old son, Owain, has abruptly left their home in Llandudno. While he had been mentioning a girlfriend in South Wales, his sudden silence and isolation have left his parents worried about his well-being.
@@ -40,15 +40,15 @@ e.g. osintuk{John_Doe_2003_London}
 
 예: osintuk{John_Doe_2003_London}
 
-## 주어진 파일
+### 주어진 파일
 
 ![image.png](/assets/img/2026-12-24-The_Disappearance_of_Owain_Hughes_1.png)
 
 사진 4개와 `CASE FILE - OWAIN HUGHES.pdf` 파일 하나를 준다.
 
-## 분석
+### 분석
 
-### PDF 분석
+#### PDF 분석
 
 ![image.png](/assets/img/2026-12-24-The_Disappearance_of_Owain_Hughes_2.png)
 
@@ -62,7 +62,7 @@ Last known location과 `Owain Hughes, 19, left home in Llandudno abruptly.` 부�
 
 ---
 
-# **A Bittersweet Memory**
+## A Bittersweet Memory
 
 ```
 The Hughes family has provided a collection of photos recovered from Owain's room, several of which depict a life they don't recognise.
@@ -103,7 +103,7 @@ e.g. osintuk{Entity_Name}
 
 예: osintuk{실체_이름}
 
-## 분석
+### 분석
 
 ![Owain (PARTIAL CORRUPTION).png](/assets/img/2026-12-24-The_Disappearance_of_Owain_Hughes_4.png)
 
@@ -131,7 +131,7 @@ e.g. osintuk{Entity_Name}
 
 ---
 
-# **The Drone Footage**
+## The Drone Footage
 
 ```
 Since the family suspect that Owain has headed south, it has jogged their memory. They remembered a video he sent via WhatsApp during a previous visit to his girlfriend. Owain is a bit of a drone enthusiast; when his parents asked where he was, he simply sent back some aerial footage of the coast without actually naming the location.
@@ -160,7 +160,7 @@ e.g. osintuk{Newton-on-the-Moor}
 
 예: osintuk{Newton-on-the-Moor}
 
-## 분석
+### 분석
 
 ![image.png](/assets/img/2026-12-24-The_Disappearance_of_Owain_Hughes_9.png)
 
@@ -198,7 +198,7 @@ e.g. osintuk{Newton-on-the-Moor}
 
 ---
 
-# **Static on the Line**
+## Static on the Line
 
 ```
 A worried friend of Owain’s from North Wales has come forward. He received a brief WhatsApp audio message from Owain just before the trail went cold. Recognising the potential importance of the message, the friend forwarded it to the family, who have now passed it on to you.
@@ -233,7 +233,7 @@ e.g. osintuk{Llundain_Paddington}
 
 예: osintuk{Llundain_Paddington}
 
-## 분석
+### 분석
 
 주어진 오디오 파일을 들으면, TTS로 나오는 “Dw i’n iawn, paid â phoeni. Bydda i’n cysylltu’n fuan" 뒤에 작은 소리로 다른 말소리가 들린다. 기차에서 내리는 순간이니 아마 이 소리가 역을 알아낼 수 있는 힌트일 것이다.
 
@@ -245,7 +245,7 @@ e.g. osintuk{Llundain_Paddington}
 
 +) 앞의 프로쇼기는 풀고 AI에게 질문해보니 **"Croeso i..."** (크로이소 이 / 크로쇼 이 — *"~에 오신 것을 환영합니다"*) 부분이라고 한다.
 
-# **[SIDE-QUEST] - The Vanished Mansion**
+## [SIDE-QUEST] - The Vanished Mansion
 
 ```
 While investigating the area near the drone footage, you might stumble upon the history of a grand estate that once dominated the cliffs. This was Dunraven Castle, a massive mansion that fell into ruin after the family who owned it faced staggering debts and "death duties" (inheritance taxes). Rather than selling it, the structure was largely stripped and eventually dynamited in the mid-20th century. Today, only the walled gardens and the building's stone "footprint" remain.
@@ -274,7 +274,7 @@ e.g. osintuk{drawing_room}
 
 예: osintuk{drawing_room}
 
-## 해결
+### 해결
 
 성의 1층 평면도를 찾아보라고 하니 `1888 : Dunraven Castle floor plan` 검색을 해보았고
 
@@ -294,7 +294,7 @@ e.g. osintuk{drawing_room}
 
 flag: `osintuk{own_room}`
 
-# **Digital Footprint**
+## Digital Footprint
 
 ```
 With Owain now tracked to Cardiff, we need to see what he’s been doing in the city. While he was quiet on his "official" social media with family, he likely maintained a more private presence to stay connected with his new social circle.
@@ -328,7 +328,7 @@ e.g. osintuk{johnsmith _17895789324672}
 
 예: osintuk{johnsmith _17895789324672}
 
-## 풀이
+### 풀이
 
 일단 이름이 Owain Hughes니까 이걸로 검색해보면
 
@@ -366,7 +366,7 @@ ID의 경우 ID 찾는 사이트로 얻을 수 있다.
 
 flag: `osintuk{owain_hughes06_2015498369553055744}`
 
-# The Name Behind the Screen
+## The Name Behind the Screen
 
 ```
 While reviewing Owain’s public X posts, you notice something important, a personal detail that strongly suggests who he has been spending time with since arriving in Cardiff.
@@ -393,7 +393,7 @@ e.g. osintuk{Anne}
 - 공백이나 불필요한 문자는 포함하지 마세요
 예: osintuk{Anne}
 
-## 분석
+### 분석
 
 ![image.png](/assets/img/2026-12-24-The_Disappearance_of_Owain_Hughes_28.png)
 
@@ -405,7 +405,7 @@ e.g. osintuk{Anne}
 
 `osintuk{Emina}`
 
-# **[SIDE-QUEST] - What’s Occurrin’?**
+## [SIDE-QUEST] - What’s Occurrin’?
 
 ```
 While reviewing Owain’s X profile, something in his biography stands out. It doesn’t look like a standard personal description... Instead, it reads more like a specific reference or a quote lifted from popular culture.
@@ -442,7 +442,7 @@ BBC Wales의 Owain Hughes의 joke에 관련된 영상이 있다.
 
 그러면 답은 `osintuk{Gavin_and_Stacey}`이다.
 
-# **The Coded Twist**
+## The Coded Twist
 
 ```
 Following the latest developments in Cardiff, we have received a direct message from one of Owain’s close friends back home in North Wales. Owain had remained in occasional contact with this friend after leaving, but the messages became increasingly vague, as though he was worried someone else might see them.
@@ -497,7 +497,7 @@ e.g. osintuk{decoded_message_here}
 - 공백은 모두 밑줄(_)로 대체하세요.
 예: osintuk{해독된_메시지}
 
-## 분석
+### 분석
 
 암호 해독에서 중요한 부분을 나는 “Find the right book and you’ll understand everything.” 부분이라 생각했다.
 
@@ -573,7 +573,7 @@ F a l i l y a b u s e M e n o t i a f e
 
 후기로 아무리 OSINT가 이런 점이 강하다 하더라도, 적어도 영어로 쓰라곤 해줬으면 좋았을 것 같다…
 
-# **A Familiar Stop**
+## A Familiar Stop
 
 ```
 Investigator's Update: The decoded message from Task #7 changes everything. We were hired to reunite a family, but the evidence now suggests that "home" may be the most dangerous place for Owain.
@@ -612,7 +612,7 @@ e.g. osintuk{location_name}
 - 공백은 밑줄(_)로 대체하세요
 예: osintuk{장소명}
 
-## 분석
+### 분석
 
 X 게시물을 보면
 
@@ -630,7 +630,7 @@ Strava에 들어가 보면, 동선을 볼 수 있다.
 
 `osintuk{Tesco_Express}`
 
-# **Putting Together the Pieces**
+## Putting Together the Pieces
 
 ```
 After Owain’s stop at Tesco, his running activity ends abruptly at the nearby bus station. The sudden change in route suggests something may have happened immediately after his visit.
@@ -666,7 +666,7 @@ e.g. osintuk{8317_21}
 - 카드 번호의 마지막 4자리와 클럽카드 잔액을 밑줄(_)로 구분하여 입력하세요.
 예: osintuk{8317_21}
 
-## 분석
+### 분석
 
 ![Receipt.jpg](/assets/img/2026-12-24-The_Disappearance_of_Owain_Hughes_43.jpg)
 
@@ -674,7 +674,7 @@ e.g. osintuk{8317_21}
 
 이거 최근 아스트라 바이럴글로 많이 돌던데, 역시나 그냥 해보겠다.
 
-### 조각 맞추기
+#### 조각 맞추기
 
 ![image.png](/assets/img/2026-12-24-The_Disappearance_of_Owain_Hughes_44.png)
 
@@ -688,7 +688,7 @@ e.g. osintuk{8317_21}
 
 따라서 `osintuk{0218_56}`
 
-# **The Gatekeepers**
+## The Gatekeepers
 
 ```
 Following the heated argument outside the station, the witness felt uneasy leaving the young woman alone. She decided to follow at a distance as the woman walked away from the Tesco and towards the entrance of a modern apartment building around the corner.
@@ -721,7 +721,7 @@ e.g. osintuk{Agent_Name_Ltd-DDMMYYYY}
 - 날짜: DDMMYYYY 형식(슬래시 없음)을 사용하십시오.
 예: osintuk{Agent_Name_Ltd-DDMMYYYY}
 
-## 분석
+### 분석
 
 일단 위에서 찾았던 Tesco Express는 Cardiff Central 역 근처의 해당 장소이며 Black Sheep Coffee는 그 근처다.
 
@@ -737,7 +737,7 @@ e.g. osintuk{Agent_Name_Ltd-DDMMYYYY}
 
 답: `osintuk{Urbanbubble_Ltd-12042028}`
 
-# **Hidden in Plain Sight**
+## Hidden in Plain Sight
 
 ```
 We now have a confirmed lead on the apartment building opposite Black Sheep Coffee, as well as the registered managing agent responsible for the property. With this information, we attempted to make contact and progress the investigation further.
@@ -776,7 +776,7 @@ e.g. osintuk{07123456789}
 - 번호 앞에 +를 붙이지 말고 “07...”로 시작하도록 입력하세요.
 예: osintuk{07123456789}
 
-## 분석
+### 분석
 
 그동안 확보한 증거를 다시 살펴보라 해서, 우선 떠오른 게 가족의 공식 X 계정이었다.
 
@@ -802,7 +802,7 @@ e.g. osintuk{07123456789}
 
 답: `osintuk{07700900726}`
 
-# **The Quiet Place**
+## The Quiet Place
 
 ```
 After progressing the investigation to the apartment building opposite Black Sheep Coffee, we attempted to make contact with Owain’s girlfriend. With no response at the door and no way to confirm whether she was inside, we reviewed the evidence again and located Emina’s phone number.
@@ -856,7 +856,7 @@ AFTER SOLVING THIS QUESTION, PLEASE VISIT THE SOLUTION TAB TO CONCLUDE THE INVES
 
 이 문제를 해결한 후, '해결' 탭을 방문하여 조사를 마무리하세요.
 
-## 분석
+### 분석
 
 ![Location.png](/assets/img/2026-12-24-The_Disappearance_of_Owain_Hughes_53.png)
 
@@ -872,7 +872,7 @@ AFTER SOLVING THIS QUESTION, PLEASE VISIT THE SOLUTION TAB TO CONCLUDE THE INVES
 
 답: `osintuk{David_Davies}`
 
-# 후기
+## 후기
 
 ![image.png](/assets/img/2026-12-24-The_Disappearance_of_Owain_Hughes_56.png)
 
