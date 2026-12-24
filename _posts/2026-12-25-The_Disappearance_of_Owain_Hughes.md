@@ -1,6 +1,6 @@
 ---
 title: OSINT.UK - The Disappearance of Owain Hughes
-date: 2026-12-25
+date: 2026-12-25 00:00:00 +0900
 categories: [CTF/Wargame]
 tags: [OSINT, OSINT.UK, Wargame]
 ---
