@@ -274,7 +274,7 @@ e.g. osintuk{drawing_room}
 
 예: osintuk{drawing_room}
 
-### 해결
+### 분석
 
 성의 1층 평면도를 찾아보라고 하니 `1888 : Dunraven Castle floor plan` 검색을 해보았고
 
@@ -328,7 +328,7 @@ e.g. osintuk{johnsmith _17895789324672}
 
 예: osintuk{johnsmith _17895789324672}
 
-### 풀이
+### 분석
 
 일단 이름이 Owain Hughes니까 이걸로 검색해보면
 
@@ -427,6 +427,8 @@ e.g. osintuk{Not_Going_Out}
 - osintuk{answer} 형식을 사용하세요.
 - 공백은 모두 밑줄(_)로 대체하세요.
 예: osintuk{Not_Going_Out}
+
+### 분석
 
 프로필 설명문은 위에서 확인한 것처럼 “and before you ask, no I don't!”이다.
 
